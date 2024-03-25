@@ -7,3 +7,5 @@
 # UC04
 ![image](https://github.com/Marlon-BSF/CC6522-Projeto_1/assets/143034525/679664e7-5f19-4721-b226-2fd5e933ce90)
 # UC05
+![image](https://github.com/Marlon-BSF/CC6522-Projeto_1/assets/143034525/522612b2-bc4d-4e70-8dfe-7595a27bf361)
+# UC06
